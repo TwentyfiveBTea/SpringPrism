@@ -1,0 +1,108 @@
+# 本地工具、助手配置和知识库（子目录同样适用）
+AGENTS.md
+CLAUDE.md
+/docs/agent/
+/docs/project/
+.claude/
+.codex/
+.cursor/
+.wolf/
+Goffer本地知识库/
+八股/
+
+# 测试报告和覆盖率
+.nyc_output/
+cypress/screenshots/
+cypress/videos/
+coverage/
+test-results/
+playwright-report/
+
+# Maven
+target/
+!**/src/**/target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# Gradle
+.gradle/
+build/
+!**/src/**/build/
+
+# Java
+*.class
+*.log
+*.jar
+!**/.mvn/wrapper/maven-wrapper.jar
+!**/gradle/wrapper/gradle-wrapper.jar
+*.war
+*.nar
+*.ear
+hs_err_pid*
+replay_pid*
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+!out/.gitkeep
+
+# Eclipse
+.settings/
+.classpath
+.project
+*.swp
+*.swo
+*~
+
+# VS Code
+.vscode/
+
+# Spring Boot
+*.pid
+
+# Lombok
+.lombok/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
+*.env
+!.env.example
+!.env.*.example
+!.env.template
+application-dev.yml
+application-dev.yaml
+application-dev.properties
+application-local.*
+
+# Logs and uploads
+logs/
+uploads/
+
+# Vue 3、Vite 和 TypeScript
+node_modules/
+.pnpm-store/
+.vite/
+.cache/
+dist/
+dist-ssr/
+*.tsbuildinfo
+.vite-temp/
+.eslintcache
+.stylelintcache
+.npm/
+.yarn/unplugged/
+.yarn/install-state.gz
